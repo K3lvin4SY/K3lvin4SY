@@ -121,7 +121,7 @@ A restaurant table booking service where customers <strong>visually pick their t
 </h2>
 A suite of <strong>twelve extensions for Pterodactyl Panel 2.0</strong>, the open-source game server manager. Install only the ones you need: themes and layouts, a VS Code style file editor, a database manager, smarter backups and schedules, OAuth sign-in, and built-in tools for <strong>Minecraft, Terraria and Core Keeper</strong> with players, world maps, versions and mods. All the settings live on one shared admin page with a live preview.
 <br/>
-<em>Currently in active development, release coming later</em>
+<em>The latest release is available <a href="https://github.com/K3lvin4SY/prism/releases/tag/v1.0.0">here. <img src="assets/external-link.svg" width="18" align="texttop" /></a></em>
 
 <sub>React · TypeScript · PHP · Laravel · Tailwind CSS</sub>
 
